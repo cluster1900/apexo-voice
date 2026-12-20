@@ -23,7 +23,7 @@
     "onnxruntime-web": "^1.31.1",
     "sherpa-onnx": "2.0.1"
   },
-  "license": "MIT",
+  "license": "LicenseRef-MITNC-1.0",
   "devDependencies": {
     "playwright": "^1.65.0"
   }
